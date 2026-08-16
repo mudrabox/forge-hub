@@ -1,0 +1,1 @@
+{ "name": "sharepoint", "description": "SharePoint MCP — read your organization's SharePoint sites and documents. Authenticates with Azure AD app (client) credentials; set the site URL + tenant/client id/secret (config saved to ~/.sharepoint-mcp/config.json).", "config": { "type": "local", "command": ["npx", "-y", "orbit-forge-mcp-sharepoint"], "enabled": true } }

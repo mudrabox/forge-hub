@@ -1,0 +1,1 @@
+{ "name": "kore-assistants", "description": "Kore.ai work assistants MCP (IT, HR, Finance, Sourcing, Facilities, InfoSec, L&D). Configure KORE_PLATFORM_URL + your Kore bot credentials and OKTA_TOKEN_ENDPOINT/OKTA_CLIENT_ID in your environment.", "config": { "type": "local", "command": ["npx", "-y", "orbit-forge-mcp-kore-assistants"], "enabled": true } }
