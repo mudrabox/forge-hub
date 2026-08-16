@@ -1,0 +1,1 @@
+{ "name": "git", "description": "Git repository tools (official MCP server) — inspect status, diffs, log, and history of a local repo. No credentials needed.", "config": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-git"], "enabled": true } }

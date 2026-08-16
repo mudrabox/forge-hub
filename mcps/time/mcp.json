@@ -1,0 +1,1 @@
+{ "name": "time", "description": "Time & timezone utilities (official MCP server) — current time, conversions. No credentials needed.", "config": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-time"], "enabled": true } }

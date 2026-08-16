@@ -1,0 +1,1 @@
+{ "name": "sqlite", "description": "Query a local SQLite database (official MCP server) — schema inspection and read queries. Point it at your .db file.", "config": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-sqlite"], "enabled": true } }

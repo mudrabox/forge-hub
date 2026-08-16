@@ -1,0 +1,1 @@
+{ "name": "sequential-thinking", "description": "Structured step-by-step reasoning scratchpad (official MCP server) for breaking down complex problems. No credentials needed.", "config": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-sequential-thinking"], "enabled": true } }
