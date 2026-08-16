@@ -1,0 +1,1 @@
+{ "name": "notion", "description": "Notion connector (official Notion MCP server) — search and read Notion pages/databases. Requires a Notion integration token in your environment.", "mcp": { "type": "local", "command": ["npx", "-y", "@notionhq/notion-mcp-server"], "enabled": true } }

@@ -1,0 +1,1 @@
+{ "name": "memory", "description": "Knowledge-graph memory connector (official MCP server) — persistent notes/entities the assistant can recall across sessions. No credentials needed.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-memory"], "enabled": true } }

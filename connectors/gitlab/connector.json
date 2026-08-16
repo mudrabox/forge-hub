@@ -1,0 +1,1 @@
+{ "name": "gitlab", "description": "GitLab connector (official MCP server) — projects, issues, merge requests. Requires GITLAB_PERSONAL_ACCESS_TOKEN in your environment.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-gitlab"], "enabled": true } }

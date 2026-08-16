@@ -1,0 +1,1 @@
+{ "name": "sentry", "description": "Sentry connector (official MCP server) — inspect issues and errors. Requires a Sentry auth token in your environment.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-sentry"], "enabled": true } }

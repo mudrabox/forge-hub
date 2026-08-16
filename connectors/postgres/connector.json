@@ -1,0 +1,1 @@
+{ "name": "postgres", "description": "PostgreSQL connector — read-only SQL access to a database for schema inspection and queries. Set the connection string via the POSTGRES_URL argument.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-postgres"], "enabled": true } }

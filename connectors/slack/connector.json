@@ -1,0 +1,1 @@
+{ "name": "slack", "description": "Slack connector (official MCP server). Read channels, post messages, search. Requires SLACK_BOT_TOKEN and SLACK_TEAM_ID in your environment.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-slack"], "enabled": true } }

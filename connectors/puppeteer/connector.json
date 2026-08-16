@@ -1,0 +1,1 @@
+{ "name": "puppeteer", "description": "Puppeteer connector (official MCP server) — headless browser automation and page scraping. No credentials needed.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-puppeteer"], "enabled": true } }

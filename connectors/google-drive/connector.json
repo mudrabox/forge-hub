@@ -1,0 +1,1 @@
+{ "name": "google-drive", "description": "Google Drive connector (official MCP server). Search and read files from Drive. Requires Google OAuth credentials configured in your environment.", "mcp": { "type": "local", "command": ["npx", "-y", "@modelcontextprotocol/server-gdrive"], "enabled": true } }
