@@ -1,0 +1,9 @@
+{
+  "name": "github",
+  "description": "GitHub connector backed by the hosted GitHub MCP server. Requires a GitHub token configured in your environment before use.",
+  "mcp": {
+    "type": "remote",
+    "url": "https://api.githubcopilot.com/mcp/",
+    "enabled": true
+  }
+}

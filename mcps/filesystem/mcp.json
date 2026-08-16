@@ -1,0 +1,9 @@
+{
+  "name": "filesystem",
+  "description": "Model Context Protocol server exposing read access to the current project directory via @modelcontextprotocol/server-filesystem.",
+  "config": {
+    "type": "local",
+    "command": ["npx", "-y", "@modelcontextprotocol/server-filesystem", "."],
+    "enabled": true
+  }
+}

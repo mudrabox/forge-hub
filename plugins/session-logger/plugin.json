@@ -1,0 +1,5 @@
+{
+  "name": "session-logger",
+  "description": "Minimal OpenCode plugin that logs session lifecycle events to the console. A safe starting point for writing your own plugins.",
+  "entry": "index.ts"
+}
