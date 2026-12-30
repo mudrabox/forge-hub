@@ -1,0 +1,9 @@
+{
+  "name": "altworthy",
+  "description": "Compare alternatives to Big Tech apps by ownership, price and license. Free lookups need no account. Submissions and corrections require OAuth.",
+  "config": {
+    "type": "remote",
+    "url": "https://altworthy.com/mcp",
+    "enabled": true
+  }
+}
